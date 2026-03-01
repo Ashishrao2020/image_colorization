@@ -1,0 +1,27 @@
+body {
+  margin: 0;
+  background: #0d0d0d;
+  color: white;
+  font-family: "Inter", sans-serif;
+}
+
+.app {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.hero h1 {
+  font-size: 56px;
+  font-weight: 800;
+}
+
+.hero p {
+  color: #aaa;
+  font-size: 18px;
+  margin-top: 10px;
+}
+
+footer {
+  margin-top: 80px;
+  color: #555;
+}
